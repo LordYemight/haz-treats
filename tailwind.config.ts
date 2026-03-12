@@ -8,9 +8,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: "#006400",
-        secondary: "#FFFFFF",
-        accent: "#3CB371",
+        primary: "#1B4332",    // Forest Green
+        secondary: "#FDFBF7",  // Cream
+        accent: "#81A38D",     // Sage
+        gold: "#C5A059",       // Premium Gold
+        cream: "#FDFBF7",
       },
       fontFamily: {
         sans: ["var(--font-body)"],
